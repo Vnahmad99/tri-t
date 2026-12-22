@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="vi" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trắc Nghiệm Triết Học Mác - Lênin (Câu 1 - 50)</title>
+    <!-- Tải Tailwind CSS hỗ trợ Dark Mode dạng class -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Hiệu ứng xuất hiện mượt mà */
+        .fade-in {
+            animation: fadeIn 0.3s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Thanh cuộn tinh tế */
+        .palette-scroll::-webkit-scrollbar {
+            width: 6px;
+        }
+        .palette-scroll::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .palette-scroll::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 9999px;
+        }
+        .dark .palette-scroll::-webkit-scrollbar-thumb {
+            background: #475569;
+        }
+    </style>
+</head>
+<!-- BACKGROUND CHÍNH: Gradient nhẹ nhàng ở cả chế độ Sáng và Tối -->
+<body class="bg-gradient-to-br from-slate-100 via-indigo-50/40 to-slate-100 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 text-slate-800 dark:text-slate-100 min-h-screen flex flex-col transition-colors duration-300">
+
+    <!-- HEADER CỐ ĐỊNH (Kính mờ - Backdrop Blur) -->
+    <header class="bg-white/85 dark:bg-slate-900/85 backdrop-blur-md border-b border-slate-200/80 dark:border-slate-800/80 sticky top-0 z-30 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+            <!-- Logo & Tiêu đề -->
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-blue-500 text-white flex items-center justify-center font-extrabold text-lg shadow-md shadow-indigo-500/20 shrink-0">
+                    ML
+                </div>
+                <div>
+                    <h1 class="font-bold text-slate-900 dark:text-white text-sm sm:text-base leading-tight">Triết Học Mác - Lênin</h1>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Ngân hàng câu hỏi trắc nghiệm • Câu 1 – 50</p>
+                </div>
+            </div>
+
+            <!-- Nút Chuyển đổi Sáng / Tối & Đổi đề -->
+            <div class="flex items-center gap-2 sm:gap-3">
+                <button id="theme-toggle-btn" onclick="toggleTheme()" title="Chuyển chế độ Sáng/Tối" class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-amber-400 hover:bg-slate-200 dark:hover:bg-slate-700 transition cursor-pointer">
+                    <svg id="icon-sun" class="w-5 h-5 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                    </svg>
+                    <svg id="icon-moon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path>
+                    </svg>
+                </button>
+                <button id="header-setup-btn" onclick="returnToSetup()" class="hidden px-3 py-2 text-xs sm:text-sm font-semibold text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/60 hover:bg-indigo-100 dark:hover:bg-indigo-900/60 rounded-xl transition cursor-pointer">
+                    Cài đặt
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- KHU VỰC NỘI DUNG CHÍNH -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+        <!-- 1. MÀN HÌNH THIẾT LẬP -->
+        <section id="setup-screen" class="max-w-xl mx-auto mt-4 fade-in">
+            <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-xl shadow-slate-200/60 dark:shadow-none border border-slate-200 dark:border-slate-800 overflow-hidden">
+                <!-- Phần đầu thẻ Gradient -->
+                <div class="bg-gradient-to-r from-indigo-600 via-indigo-700 to-blue-600 p-6 sm:p-8 text-white">
+                    <span class="inline-block px-3 py-1 bg-white/20 rounded-full text-xs font-semibold tracking-wide mb-3">
+                        ĐÃ NẠP <span id="total-bank-count">50</span> CÂU HỎI (1 – 50)
+                    </span>
+                    <h2 class="text-2xl font-bold mb-2">Thiết lập bài trắc nghiệm</h2>
+                    <p class="text-indigo-100 text-sm">
+                        Bộ câu hỏi đã sẵn sàng. Bạn có thể tùy chọn xáo trộn câu hỏi hoặc đáp án trước khi bắt đầu.
+                    </p>
+                </div>
+
+                <!-- Phần thân thẻ -->
+                <div class="p-6 sm:p-8 space-y-5">
+                    <div class="space-y-3">
+                        <label class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-indigo-400 bg-slate-50/50 dark:bg-slate-800/40 cursor-pointer transition">
+                            <div class="pr-4">
+                                <div class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Đảo thứ tự câu hỏi</div>
+                                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Xáo trộn ngẫu nhiên từ câu 1 đến câu 50</div>
+                            </div>
+                            <input type="checkbox" id="toggle-shuffle-questions" class="w-5 h-5 accent-indigo-600 rounded cursor-pointer">
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-indigo-400 bg-slate-50/50 dark:bg-slate-800/40 cursor-pointer transition">
+                            <div class="pr-4">
+                                <div class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Đảo thứ tự đáp án A, B, C, D</div>
+                                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Xáo trộn vị trí các phương án trả lời</div>
+                            </div>
+                            <input type="checkbox" id="toggle-shuffle-options" class="w-5 h-5 accent-indigo-600 rounded cursor-pointer">
+                        </label>
+
+                        <label class="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-slate-700 hover:border-indigo-400 bg-slate-50/50 dark:bg-slate-800/40 cursor-pointer transition">
+                            <div class="pr-4">
+                                <div class="font-semibold text-slate-900 dark:text-white text-sm sm:text-base">Tự động chuyển câu tiếp theo</div>
+                                <div class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Tự chuyển sang câu mới sau 1.5 giây khi chọn xong</div>
+                            </div>
+                            <input type="checkbox" id="toggle-auto-next" class="w-5 h-5 accent-indigo-600 rounded cursor-pointer">
+                        </label>
+                    </div>
+
+                    <button onclick="startQuiz()" class="w-full py-3.5 px-6 bg-indigo-600 hover:bg-indigo-700 active:scale-[0.99] text-white font-bold rounded-xl shadow-md shadow-indigo-500/20 transition text-base cursor-pointer">
+                        Bắt đầu làm bài (50 câu) →
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. MÀN HÌNH LÀM BÀI -->
+        <section id="quiz-screen" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-6 items-start fade-in">
+            <!-- Cột trái: Thanh tiến độ + Câu hỏi -->
+            <div class="lg:col-span-8 space-y-5">
+                <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-4 sm:p-5 shadow-sm">
+                    <div class="flex flex-wrap items-center justify-between gap-3 text-sm mb-3">
+                        <div class="font-semibold text-slate-700 dark:text-slate-200">
+                            Đã làm: <span id="stat-answered" class="text-indigo-600 dark:text-indigo-400 font-bold">0/50</span>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-semibold">
+                            <span class="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300">Đúng: <span id="stat-correct">0</span></span>
+                            <span class="px-2.5 py-1 rounded-lg bg-rose-50 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300">Sai: <span id="stat-wrong">0</span></span>
+                            <span class="px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300">Điểm: <span id="stat-score">0.0</span>/10</span>
+                        </div>
+                    </div>
+                    <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                        <div id="progress-bar" class="h-full bg-indigo-600 rounded-full transition-all duration-300" style="width: 0%"></div>
+                    </div>
+                </div>
+
+                <!-- Thẻ câu hỏi -->
+                <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 sm:p-7 shadow-sm">
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+                        <div class="flex items-center gap-2">
+                            <span id="question-index-badge" class="inline-flex items-center px-3 py-1 rounded-lg bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs font-bold">
+                                Câu 1 / 50
+                            </span>
+                            <span id="original-id-badge" class="inline-flex items-center px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 text-xs font-medium">
+                                Gốc: Câu 1
+                            </span>
+                        </div>
+                        <span id="question-status-badge" class="hidden text-xs font-bold px-2.5 py-1 rounded-lg"></span>
+                    </div>
+
+                    <h2 id="question-text" class="text-base sm:text-lg font-semibold text-slate-900 dark:text-white leading-relaxed mb-6">
+                        Đang tải câu hỏi...
+                    </h2>
+
+                    <div id="options-container" class="space-y-3"></div>
+
+                    <div id="explanation-box" class="hidden mt-6 p-4 sm:p-5 rounded-xl border text-sm leading-relaxed fade-in">
+                        <div id="explanation-title" class="font-bold mb-1"></div>
+                        <p id="explanation-text" class="text-slate-700 dark:text-slate-200"></p>
+                    </div>
+
+                    <div class="flex items-center justify-between gap-3 mt-8 pt-5 border-t border-slate-100 dark:border-slate-800">
+                        <button id="btn-prev" onclick="prevQuestion()" class="px-4 py-2.5 sm:px-5 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-medium text-sm hover:bg-slate-50 dark:hover:bg-slate-800 disabled:opacity-40 disabled:cursor-not-allowed transition cursor-pointer">
+                            ← Câu trước
+                        </button>
+                        <button id="btn-next" onclick="nextQuestion()" class="px-4 py-2.5 sm:px-5 rounded-xl bg-indigo-600 text-white font-medium text-sm hover:bg-indigo-700 disabled:opacity-40 disabled:cursor-not-allowed transition cursor-pointer">
+                            Câu tiếp theo →
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cột phải: Bảng điều hướng 50 câu -->
+            <aside class="lg:col-span-4 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm lg:sticky lg:top-24">
+                <div class="flex items-center justify-between mb-3">
+                    <h3 class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">Danh sách 50 câu</h3>
+                    <span class="text-xs text-slate-500 dark:text-slate-400">Chọn nhanh</span>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2 text-xs text-slate-600 dark:text-slate-400 mb-4 pb-3 border-b border-slate-100 dark:border-slate-800">
+                    <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-slate-200 dark:bg-slate-700"></span><span>Chưa làm</span></div>
+                    <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-emerald-500"></span><span>Đúng</span></div>
+                    <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-rose-500"></span><span>Sai</span></div>
+                    <div class="flex items-center gap-1.5"><span class="w-3 h-3 rounded border-2 border-indigo-600 bg-indigo-50 dark:bg-indigo-950"></span><span>Đang chọn</span></div>
+                </div>
+
+                <div id="palette-grid" class="grid grid-cols-5 sm:grid-cols-6 lg:grid-cols-5 gap-2 max-h-72 overflow-y-auto palette-scroll pr-1"></div>
+
+                <div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-800 space-y-2.5">
+                    <button onclick="openSummaryModal()" class="w-full py-2.5 px-4 rounded-xl bg-slate-900 dark:bg-indigo-600 hover:bg-slate-800 dark:hover:bg-indigo-700 text-white text-sm font-semibold transition cursor-pointer">
+                        Nộp bài / Xem điểm
+                    </button>
+                    <button onclick="restartQuiz()" class="w-full py-2.5 px-4 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 text-sm font-medium transition cursor-pointer">
+                        Làm lại từ đầu
+                    </button>
+                </div>
+            </aside>
+        </section>
+
+        <!-- 3. MODAL KẾT QUẢ -->
+        <div id="summary-modal" class="hidden fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
+            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-2xl fade-in text-center">
+                <div class="w-16 h-16 rounded-full bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center text-3xl mx-auto mb-4">🎓</div>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-1">Kết quả bài làm</h3>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mb-6">Bạn có thể đóng để xem lại từng câu hoặc làm lại bài mới.</p>
+
+                <div class="grid grid-cols-3 gap-3 mb-5">
+                    <div class="bg-slate-50 dark:bg-slate-800 rounded-xl p-3 border border-slate-100 dark:border-slate-700">
+                        <div class="text-xs text-slate-500 dark:text-slate-400 mb-1">Đã làm</div>
+                        <div id="modal-answered" class="text-lg font-bold text-slate-900 dark:text-white">0/50</div>
+                    </div>
+                    <div class="bg-emerald-50 dark:bg-emerald-950/50 rounded-xl p-3 border border-emerald-100 dark:border-emerald-900">
+                        <div class="text-xs text-emerald-700 dark:text-emerald-400 mb-1">Đúng</div>
+                        <div id="modal-correct" class="text-lg font-bold text-emerald-700 dark:text-emerald-400">0</div>
+                    </div>
+                    <div class="bg-rose-50 dark:bg-rose-950/50 rounded-xl p-3 border border-rose-100 dark:border-rose-900">
+                        <div class="text-xs text-rose-700 dark:text-rose-400 mb-1">Sai</div>
+                        <div id="modal-wrong" class="text-lg font-bold text-rose-700 dark:text-rose-400">0</div>
+                    </div>
+                </div>
+
+                <div class="bg-indigo-50 dark:bg-indigo-950/60 rounded-xl p-4 mb-6">
+                    <div class="text-xs font-semibold text-indigo-700 dark:text-indigo-300 uppercase tracking-wide">Điểm số (thang 10)</div>
+                    <div id="modal-score" class="text-3xl font-extrabold text-indigo-700 dark:text-indigo-300 mt-1">0.0 / 10</div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3">
+                    <button onclick="closeSummaryModal()" class="flex-1 py-2.5 px-4 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200 font-medium text-sm transition cursor-pointer">
+                        Xem lại bài
+                    </button>
+                    <button onclick="returnToSetup()" class="flex-1 py-2.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm transition cursor-pointer">
+                        Về trang thiết lập
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER NHẸ NHÀNG -->
+    <footer class="py-4 text-center text-xs text-slate-400 dark:text-slate-600">
+        Triết Học Mác - Lênin • DHDI21A
+    </footer>
+
+    <script>
+        const THEME_KEY = "triet_hoc_ml_theme";
+        const LETTERS = ["A", "B", "C", "D"];
+
+        // NGÂN HÀNG CÂU HỎI TỪ 1 ĐẾN 50
+        const QUESTION_BANK = [
+            {
+                id: 1,
+                question: "Triết học ra đời từ những nguồn gốc nào?",
+                options: [
+                    "Nguồn gốc nhận thức và nguồn gốc kinh tế - xã hội.",
+                    "Nguồn gốc nhận thức và nguồn gốc xã hội.",
+                    "Nguồn gốc tâm lý và nguồn gốc tôn giáo.",
+                    "Nguồn gốc tâm lý và nguồn gốc nhận thức."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Triết học ra đời từ hai nguồn gốc: Nguồn gốc nhận thức và nguồn gốc xã hội (Trang 19-20)."
+            },
+            {
+                id: 2,
+                question: "Theo quan điểm của Triết học Mác - Lênin, nguồn gốc nhận thức dẫn đến sự ra đời của triết học là gì?",
+                options: [
+                    "Khi xã hội loài người đã có sự phân chia giai cấp.",
+                    "Tư duy của con người đã đạt đến trình độ trừu tượng hóa và khái quát hóa về thế giới khách quan.",
+                    "Khi xã hội có sự phân chia giữa nông nghiệp và thủ công nghiệp.",
+                    "Khi xã hội có sự phân chia lao động giữa người giàu và người nghèo."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Tư duy con người đạt trình độ trừu tượng hóa, khái quát hóa cao, hình thành các quan điểm chung nhất về thế giới (Trang 21)."
+            },
+            {
+                id: 3,
+                question: "Theo quan điểm của Triết học Mác - Lênin, nguồn gốc xã hội cho sự ra đời của triết học là:",
+                options: [
+                    "Loài người đã xuất hiện giai cấp, nhà nước.",
+                    "Nền sản xuất xã hội đã có sự phân công lao động.",
+                    "Lao động trí óc đã tách khỏi lao động chân tay.",
+                    "Bao gồm tất cả các đáp án trên."
+                ],
+                correctIndex: 3,
+                explanation: "Đáp án D. Nguồn gốc xã hội gồm: Phân công lao động xã hội, sự tách rời lao động trí óc và chân tay, xuất hiện chế độ tư hữu và giai cấp (Trang 21-22)."
+            },
+            {
+                id: 4,
+                question: "Một trong những nguồn gốc xã hội cho sự ra đời của triết học là:",
+                options: [
+                    "Nền sản xuất xã hội chưa có sự phân công lao động.",
+                    "Lao động trí óc đã tách khỏi lao động chân tay.",
+                    "Xã hội loài người chưa xuất hiện giai cấp, nhà nước.",
+                    "Lao động cụ thể gắn liền với lao động trừu tượng."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Một trong những nguồn gốc xã hội quan trọng là lao động trí óc đã tách khỏi lao động chân tay (Trang 22)."
+            },
+            {
+                id: 5,
+                question: "Một trong những nguồn gốc xã hội cho sự ra đời của triết học là:",
+                options: [
+                    "Xã hội loài người chưa xuất hiện giai cấp, nhà nước.",
+                    "Xã hội loài người xuất hiện giai cấp.",
+                    "Lao động cụ thể gắn liền với lao động trừu tượng.",
+                    "Lao động trí óc gắn liền với lao động chân tay."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Triết học chỉ ra đời khi xã hội đã xuất hiện giai cấp và có sự phân công lao động (Trang 22)."
+            },
+            {
+                id: 6,
+                question: "Ở Trung Quốc, thuật ngữ triết học được hiểu là gì?",
+                options: [
+                    "Triết học là biểu hiện cao của trí tuệ, là sự hiểu biết sâu sắc của con người về toàn bộ thế giới.",
+                    "Triết học là sự chiêm ngưỡng thế giới.",
+                    "Triết học là yêu thích nghiên cứu.",
+                    "Triết học là giải thoát."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Ở Trung Quốc, triết học (Triết) là biểu hiện cao của trí tuệ, là sự hiểu biết sâu sắc về thế giới (Trang 18)."
+            },
+            {
+                id: 7,
+                question: "Theo chủ nghĩa Mác - Lênin, triết học là gì?",
+                options: [
+                    "Là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí của con người trong thế giới đó.",
+                    "Là khoa học về những quy luật vận động, phát triển chung nhất của tự nhiên.",
+                    "Là khoa học về những quy luật vận động, phát triển chung nhất của xã hội và tư duy.",
+                    "Bao gồm tất cả các đáp án trên."
+                ],
+                correctIndex: 3,
+                explanation: "Đáp án D. Theo quan điểm Mác - Lênin: Triết học là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí con người trong thế giới đó (Trang 25)."
+            },
+            {
+                id: 8,
+                question: "Trong lịch sử triết học, người đầu tiên xác lập đối tượng của triết học một cách hợp lý nhất là:",
+                options: [
+                    "C.Mác.",
+                    "Feuerbach.",
+                    "Hegel.",
+                    "Ph. Ăngghen."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. C.Mác là người sáng lập, đặt nền móng đầu tiên xác lập đối tượng triết học một cách hợp lý nhất (Trang 29)."
+            },
+            {
+                id: 9,
+                question: "Đối tượng nghiên cứu của triết học phương Tây thời Trung cổ là gì?",
+                options: [
+                    "Tập trung nghiên cứu các chủ đề như niềm tin tôn giáo, thiên đường, địa ngục.",
+                    "Về nhận thức và văn hóa, tư tưởng.",
+                    "Nghiên cứu về tự nhiên, xã hội.",
+                    "Nghiên cứu về lịch sử, văn hóa của nhân loại."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Thời Trung cổ, triết học bị chi phối bởi thần học, tập trung vào niềm tin tôn giáo, thiên đường, địa ngục (Trang 27)."
+            },
+            {
+                id: 10,
+                question: "Thế giới quan chung nhất, phổ biến nhất, đặc trưng được dùng trong mỗi ngành khoa học và trong toàn bộ đời sống xã hội là:",
+                options: [
+                    "Thế giới quan triết học.",
+                    "Thế giới quan tôn giáo.",
+                    "Thế giới quan khoa học.",
+                    "Thế giới quan huyền thoại."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Thế giới quan triết học là thế giới quan chung nhất, phổ biến nhất (Trang 31)."
+            },
+            {
+                id: 11,
+                question: "Hạt nhân lý luận của thế giới quan theo quan điểm của triết học Mác - Lênin là gì?",
+                options: [
+                    "Triết học.",
+                    "Văn học.",
+                    "Văn hóa.",
+                    "Giáo lý tôn giáo."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Theo Mác - Lênin: Triết học đóng vai trò là hạt nhân lý luận của thế giới quan (Trang 32)."
+            },
+            {
+                id: 12,
+                question: "Theo Ph. Ăngghen, vấn đề cơ bản lớn của mọi triết học, đặc biệt là triết học hiện đại, là vấn đề quan hệ giữa những yếu tố nào?",
+                options: [
+                    "Vật chất và vận động.",
+                    "Tư duy và tồn tại.",
+                    "Tư tưởng và nhận thức.",
+                    "Tư tưởng và hiện thực."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Vấn đề cơ bản lớn của mọi triết học là quan hệ giữa tư duy và tồn tại (Trang 33)."
+            },
+            {
+                id: 13,
+                question: "Theo Triết học Mác - Lênin, vấn đề cơ bản của triết học là:",
+                options: [
+                    "Mối quan hệ giữa vật chất và không gian, thời gian.",
+                    "Mối quan hệ giữa ý thức và vận động.",
+                    "Mối quan hệ giữa vật chất và ý thức.",
+                    "Mối quan hệ giữa ý thức và không gian, thời gian."
+                ],
+                correctIndex: 2,
+                explanation: "Đáp án C. Vấn đề cơ bản của triết học là mối quan hệ giữa vật chất và ý thức (Trang 33)."
+            },
+            {
+                id: 14,
+                question: "Việc giải quyết vấn đề cơ bản của triết học có vai trò như thế nào đối với sự phân loại triết học?",
+                options: [
+                    "Là cơ sở phê phán, bác bỏ chủ nghĩa duy tâm.",
+                    "Là bằng chứng đề cao chủ nghĩa duy vật.",
+                    "Là dự báo để xây dựng phương pháp luận và thế giới quan cho chủ nghĩa duy vật và chủ nghĩa duy tâm.",
+                    "Là tiêu chuẩn để xác định lập trường, thế giới quan của các triết gia và học thuyết triết học."
+                ],
+                correctIndex: 3,
+                explanation: "Đáp án D. Là tiêu chuẩn xác định lập trường thế giới quan (duy vật hay duy tâm) của các triết gia (Trang 34)."
+            },
+            {
+                id: 15,
+                question: "Mặt thứ hai trong vấn đề cơ bản của triết học là:",
+                options: [
+                    "Con người có khả năng nhận thức được thế giới hay không?",
+                    "Thế giới vật chất có được sinh ra và mất đi hay không?",
+                    "Vật chất và ý thức cái nào có trước, cái nào có sau?",
+                    "Cuộc sống của con người sẽ đi về đâu?"
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Mặt thứ hai: Con người có khả năng nhận thức được thế giới hay không? (Trang 34)."
+            },
+            {
+                id: 16,
+                question: "Giải quyết mặt thứ nhất trong vấn đề cơ bản của triết học đã xác lập nên những trường phái lớn nào?",
+                options: [
+                    "Chủ nghĩa duy vật siêu hình và chủ nghĩa duy vật biện chứng.",
+                    "Chủ nghĩa duy vật và chủ nghĩa duy tâm.",
+                    "Chủ nghĩa duy tâm và hoài nghi luận.",
+                    "Bất khả tri luận và khả tri luận."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Giải quyết mặt thứ nhất phân chia thành Chủ nghĩa duy vật và Chủ nghĩa duy tâm (Trang 34)."
+            },
+            {
+                id: 17,
+                question: "Theo quan điểm của Triết học Mác - Lênin, chủ nghĩa duy vật là:",
+                options: [
+                    "Khuynh hướng triết học thừa nhận ý thức là tính thứ nhất, vật chất là tính thứ hai.",
+                    "Trường phái triết học thừa nhận bản nguyên của thế giới là vật chất, vật chất là tính thứ nhất, ý thức là tính thứ hai, vật chất quyết định ý thức.",
+                    "Khuynh hướng triết học xem vật chất và ý thức cùng tồn tại, chịu sự quy định từ hiện thực khách quan.",
+                    "Trường phái triết học thừa nhận bản nguyên của thế giới là ý thức, ý thức quyết định vật chất."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Chủ nghĩa duy vật khẳng định vật chất có trước, ý thức có sau, vật chất quyết định ý thức (Trang 34)."
+            },
+            {
+                id: 18,
+                question: "Chủ nghĩa duy vật có những hình thức cơ bản nào?",
+                options: [
+                    "Chủ nghĩa duy vật chất phác, chủ nghĩa duy vật thời cận đại, chủ nghĩa duy vật siêu hình.",
+                    "Chủ nghĩa duy vật chất phác, chủ nghĩa duy vật siêu hình, chủ nghĩa duy vật biện chứng.",
+                    "Chủ nghĩa duy vật siêu hình, chủ nghĩa duy vật thế kỷ XV - XVIII, chủ nghĩa duy vật trước C.Mác.",
+                    "Chủ nghĩa duy vật thời cận đại, chủ nghĩa duy vật biện chứng, chủ nghĩa duy vật lịch sử."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Ba hình thức cơ bản: CNDV chất phác, CNDV siêu hình, CNDV biện chứng (Trang 35)."
+            },
+            {
+                id: 19,
+                question: "Hình thức đầu tiên của chủ nghĩa duy vật là:",
+                options: [
+                    "Chủ nghĩa duy vật siêu hình.",
+                    "Chủ nghĩa duy vật chất phác.",
+                    "Chủ nghĩa duy vật biện chứng.",
+                    "Chủ nghĩa duy vật thế kỷ XV - XVIII."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Hình thức đầu tiên là Chủ nghĩa duy vật chất phác thời Cổ đại (Trang 36)."
+            },
+            {
+                id: 20,
+                question: "Quan điểm triết học nào xem thế giới như một cỗ máy khổng lồ mà mỗi bộ phận tạo nên thế giới đó về cơ bản ở trong trạng thái biệt lập và tĩnh tại?",
+                options: [
+                    "Chủ nghĩa duy tâm khách quan.",
+                    "Chủ nghĩa duy vật siêu hình.",
+                    "Chủ nghĩa duy vật chất phác.",
+                    "Chủ nghĩa duy vật biện chứng."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Chủ nghĩa duy vật siêu hình thế kỷ XVII-XVIII xem thế giới như cỗ máy khổng lồ, tĩnh tại (Trang 36)."
+            },
+            {
+                id: 21,
+                question: "Về tư tưởng, vai trò tích cực của chủ nghĩa duy vật siêu hình thế kỷ XV - XVIII là:",
+                options: [
+                    "Triết học phục vụ giai cấp thống trị.",
+                    "Tạo ra bước ngoặt cách mạng trong lịch sử triết học.",
+                    "Chống lại thế giới quan duy tâm, tôn giáo.",
+                    "Thời kỳ chuyển tiếp cho sự phát triển rực rỡ của khoa học."
+                ],
+                correctIndex: 2,
+                explanation: "Đáp án C. Vai trò tích cực của CNDV siêu hình là chống lại thế giới quan duy tâm, tôn giáo, thúc đẩy khoa học thực nghiệm (Trang 36)."
+            },
+            {
+                id: 22,
+                question: "Hình thức phát triển cao nhất của chủ nghĩa duy vật là:",
+                options: [
+                    "Chủ nghĩa duy vật chất phác.",
+                    "Chủ nghĩa duy vật siêu hình.",
+                    "Chủ nghĩa duy vật biện chứng.",
+                    "Chủ nghĩa duy vật trước C.Mác."
+                ],
+                correctIndex: 2,
+                explanation: "Đáp án C. Chủ nghĩa duy vật biện chứng là hình thức phát triển cao nhất (Trang 37)."
+            },
+            {
+                id: 23,
+                question: "Theo quan điểm của Triết học Mác - Lênin, chủ nghĩa duy tâm là:",
+                options: [
+                    "Khuynh hướng triết học thừa nhận vật chất là tính thứ nhất, ý thức là tính thứ hai, vật chất quyết định ý thức.",
+                    "Khuynh hướng triết học thừa nhận vật chất và ý thức cùng tồn tại, chịu sự quy định từ hiện thực khách quan.",
+                    "Trường phái triết học thừa nhận bản nguyên của thế giới là ý thức, ý thức là tính thứ nhất, vật chất là tính thứ hai, ý thức quyết định vật chất.",
+                    "Trường phái triết học không thừa nhận cái có sẵn đầu tiên của mọi vật trong vũ trụ là vật chất."
+                ],
+                correctIndex: 2,
+                explanation: "Đáp án C. Chủ nghĩa duy tâm cho rằng ý thức/tinh thần có trước, quyết định vật chất (Trang 38)."
+            },
+            {
+                id: 24,
+                question: "Chủ nghĩa duy tâm có những hình thức cơ bản nào?",
+                options: [
+                    "Chủ nghĩa hoài nghi và thuyết bất khả tri.",
+                    "Chủ nghĩa duy danh và chủ nghĩa duy thực.",
+                    "Chủ nghĩa duy tâm khách quan và chủ nghĩa duy tâm chủ quan.",
+                    "Chủ nghĩa thực chứng và chủ nghĩa thực dụng."
+                ],
+                correctIndex: 2,
+                explanation: "Đáp án C. Hai hình thức cơ bản của CNDT: Duy tâm khách quan và Duy tâm chủ quan (Trang 38)."
+            },
+            {
+                id: 25,
+                question: "Khẳng định tính thứ nhất của ý thức, chủ nghĩa duy tâm chủ quan coi ý thức là:",
+                options: [
+                    "Ý niệm tuyệt đối.",
+                    "Tinh thần thế giới.",
+                    "Ý thức con người.",
+                    "Ý thức thần thánh."
+                ],
+                correctIndex: 2,
+                explanation: "Đáp án C. Chủ nghĩa duy tâm chủ quan thổi phồng vai trò của ý thức con người (cảm giác cá nhân) (Trang 38)."
+            },
+            {
+                id: 26,
+                question: "Chủ nghĩa duy vật và chủ nghĩa duy tâm đối lập nhau về phương diện nào?",
+                options: [
+                    "Phương pháp luận.",
+                    "Nhân sinh quan.",
+                    "Thế giới quan.",
+                    "Nhận thức luận."
+                ],
+                correctIndex: 2,
+                explanation: "Đáp án C. Sự đối lập giữa CNDV và CNDT chủ yếu về mặt Thế giới quan (Trang 39)."
+            },
+            {
+                id: 27,
+                question: "Nhà triết học nào thừa nhận vật chất và ý thức là hai bản nguyên song song cùng tồn tại, cùng quyết định nguồn gốc và sự vận động của thế giới?",
+                options: [
+                    "Descartes.",
+                    "Democritos.",
+                    "Plato.",
+                    "Newton."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Descartes là đại biểu điển hình của Nhị nguyên luận (Trang 39)."
+            },
+            {
+                id: 28,
+                question: "Trường phái triết học nào giải thích thế giới bằng cả hai bản nguyên vật chất và tinh thần cùng quyết định nguồn gốc và sự vận động của thế giới?",
+                options: [
+                    "Nhị nguyên luận.",
+                    "Nhất nguyên luận.",
+                    "Chủ nghĩa duy tâm khách quan.",
+                    "Chủ nghĩa duy vật siêu hình."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Nhị nguyên luận thừa nhận cả vật chất và tinh thần là hai bản nguyên song song tồn tại (Trang 39)."
+            },
+            {
+                id: 29,
+                question: "Giải quyết mặt thứ hai trong vấn đề cơ bản của triết học đã xác lập nên những trường phái lớn nào?",
+                options: [
+                    "Khả tri luận và bất khả tri luận.",
+                    "Chủ nghĩa duy vật và chủ nghĩa duy tâm.",
+                    "Chủ nghĩa duy tâm khách quan và chủ nghĩa duy tâm chủ quan.",
+                    "Chủ nghĩa thực chứng và chủ nghĩa duy danh."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Giải quyết mặt thứ hai (nhận thức luận) chia thành Khả tri luận và Bất khả tri luận (Trang 40)."
+            },
+            {
+                id: 30,
+                question: "Học thuyết triết học nào không thừa nhận con người có khả năng nhận thức được thế giới?",
+                options: [
+                    "Chủ nghĩa duy tâm.",
+                    "Học thuyết bất khả tri luận.",
+                    "Học thuyết hoài nghi luận.",
+                    "Học thuyết nhị nguyên luận."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Học thuyết Bất khả tri luận phủ nhận khả năng nhận thức đầy đủ về thế giới (Trang 40)."
+            },
+            {
+                id: 31,
+                question: "Trường phái triết học nào thừa nhận sự tồn tại của các sự vật, hiện tượng vật chất cảm tính?",
+                options: [
+                    "Chủ nghĩa duy vật.",
+                    "Chủ nghĩa duy vật siêu hình.",
+                    "Chủ nghĩa duy tâm.",
+                    "Chủ nghĩa duy vật biện chứng."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Chủ nghĩa duy vật luôn thừa nhận sự tồn tại khách quan của thế giới vật chất (Trang 35)."
+            },
+            {
+                id: 32,
+                question: "Điểm tương đồng của các quan niệm duy vật về vật chất thời cổ đại là:",
+                options: [
+                    "Đồng nhất vật chất với vật thể.",
+                    "Đồng nhất vật chất với giới tự nhiên.",
+                    "Đồng nhất vật chất với hiện tượng siêu nhiên.",
+                    "Đồng nhất vật chất với ý thức."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Đặc điểm chung của CNDV cổ đại là đồng nhất vật chất với một dạng vật thể cụ thể (nước, lửa, không khí...) (Trang 36)."
+            },
+            {
+                id: 33,
+                question: "Ưu điểm của các nhà triết học duy vật trước C. Mác là:",
+                options: [
+                    "Thừa nhận sự tồn tại khách quan của thế giới vật chất, lấy bản thân giới tự nhiên để giải thích tự nhiên.",
+                    "Thừa nhận sự tồn tại của các sự vật, hiện tượng nhưng phủ nhận đặc trưng 'tự thân tồn tại' của chúng.",
+                    "Là cơ sở lý luận cho sự phát triển của khoa học tự nhiên.",
+                    "Là cơ sở khoa học để giải thích và cải tạo thế giới."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Ưu điểm của CNDV chất phác là lấy bản thân giới tự nhiên để giải thích tự nhiên, không viện đến thần linh (Trang 36)."
+            },
+            {
+                id: 34,
+                question: "Nhà triết học nào cho rằng cái đầu tiên của mọi vật trong vũ trụ là 'Apeiron – một dạng vật chất đơn nhất, vô định, vô hạn và tồn tại vĩnh viễn'?",
+                options: [
+                    "Anaximander.",
+                    "Thales.",
+                    "Democritos.",
+                    "Heraclitus."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Anaximander coi cơ sở đầu tiên của vật chất là Apeiron (vô định, vô hạn) (Trang 119)."
+            },
+            {
+                id: 35,
+                question: "Nhà triết học Anaximander cho rằng cái đầu tiên của mọi vật trong vũ trụ là gì?",
+                options: [
+                    "Một dạng vật chất đơn nhất, vô định, vô hạn và tồn tại vĩnh viễn – Apeiron.",
+                    "Nguyên tử.",
+                    "Một dạng vật chất với những hạt nhỏ nhất, không thể phân chia và tồn tại vĩnh viễn.",
+                    "Một dạng vật chất đơn nhất, vô định và tồn tại vĩnh viễn – không khí."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Apeiron là dạng vật chất đơn nhất, vô định, vô hạn và tồn tại vĩnh viễn (Trang 119)."
+            },
+            {
+                id: 36,
+                question: "Nhà triết học Leucippus và Democritos quan niệm cái đầu tiên của mọi vật trong vũ trụ là:",
+                options: [
+                    "Nguyên tử.",
+                    "Kim, mộc, thủy, hỏa, thổ.",
+                    "Đất, nước, lửa, gió.",
+                    "Apeiron."
+                ],
+                correctIndex: 0,
+                explanation: "Đáp án A. Leucippus và Democritos cho rằng cơ sở của vũ trụ là nguyên tử (Trang 120)."
+            },
+            {
+                id: 37,
+                question: "Quan niệm về vật chất của chủ nghĩa duy vật siêu hình thế kỷ XVII–XVIII là gì?",
+                options: [
+                    "Đồng nhất vật chất với thế giới hiện thực khách quan.",
+                    "Đồng nhất vật chất với khối lượng.",
+                    "Đồng nhất vật chất với ý thức.",
+                    "Đồng nhất vật chất với tri thức."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. CNDV siêu hình thế kỷ XVII-XVIII đồng nhất vật chất với khối lượng (Trang 124)."
+            },
+            {
+                id: 38,
+                question: "Phương pháp tư duy nào chi phối chủ nghĩa duy vật thế kỷ XVII-XVIII?",
+                options: [
+                    "Phương pháp tư duy biện chứng.",
+                    "Phương pháp tư duy siêu hình.",
+                    "Phương pháp biện chứng duy tâm.",
+                    "Phương pháp biện chứng duy vật."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Phương pháp tư duy siêu hình chi phối chủ nghĩa duy vật thế kỷ XVII-XVIII (Trang 36)."
+            },
+            {
+                id: 39,
+                question: "Quan điểm triết học nào xem vật chất, vận động, không gian, thời gian như những thực thể khác nhau, không có mối liên hệ nội tại với nhau?",
+                options: [
+                    "Chủ nghĩa duy vật biện chứng Mác – Lênin.",
+                    "Chủ nghĩa duy vật siêu hình thế kỷ XVII–XVIII.",
+                    "Chủ nghĩa duy tâm khách quan.",
+                    "Chủ nghĩa duy tâm chủ quan."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Quan điểm siêu hình tách rời các yếu tố vật chất, vận động, không gian, thời gian (Trang 143)."
+            },
+            {
+                id: 40,
+                question: "Định nghĩa vật chất của V.I. Lênin được đề cập trong tác phẩm:",
+                options: [
+                    "Nhà nước và cách mạng.",
+                    "Sáng kiến vĩ đại.",
+                    "Bút ký triết học.",
+                    "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán."
+                ],
+                correctIndex: 3,
+                explanation: "Đáp án D. Định nghĩa vật chất của Lênin trình bày trong 'Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán' (Trang 84)."
+            },
+            {
+                id: 41,
+                question: "Điền vào chỗ trống để hoàn thiện định nghĩa vật chất của V.I. Lênin: 'Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong ..., chụp lại, phản ánh và tồn tại không lệ thuộc vào ...'",
+                options: [
+                    "Tư tưởng; cảm giác; lý tưởng.",
+                    "Cảm giác; cảm giác; cảm giác.",
+                    "Tri thức; tri thức; tri thức.",
+                    "Ý thức; tư tưởng; lý luận."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Trích dẫn đúng: vật chất là thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác chép lại, chụp lại, phản ánh."
+            },
+            {
+                id: 42,
+                question: "Định nghĩa vật chất của V.I. Lênin đề cập thuộc tính cơ bản nhất của mọi dạng vật chất là gì?",
+                options: [
+                    "Tác động qua lại lẫn nhau.",
+                    "Tồn tại khách quan.",
+                    "Không có hình dạng cụ thể.",
+                    "Không lệ thuộc vào ý thức con người."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Lênin nhấn mạnh thuộc tính cơ bản: tồn tại khách quan, độc lập với ý thức."
+            },
+            {
+                id: 43,
+                question: "Một trong những nội dung định nghĩa vật chất của V.I. Lênin là:",
+                options: [
+                    "Vật chất là tính thứ hai – cái tồn tại bên ngoài ý thức con người.",
+                    "Vật chất là thực tại khách quan – cái tồn tại hiện thực bên ngoài ý thức và không lệ thuộc vào ý thức.",
+                    "Có cấu trúc là hạt cơ bản.",
+                    "Vật chất là cái mà khi tác động vào giác quan con người không đem lại cảm giác."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Vật chất là thực tại khách quan, tồn tại không lệ thuộc ý thức (Trang 128)."
+            },
+            {
+                id: 44,
+                question: "Một trong những nội dung định nghĩa vật chất của V.I. Lênin là:",
+                options: [
+                    "Vật chất là tính thứ hai – cái tồn tại bên ngoài ý thức.",
+                    "Vật chất là cái mà khi tác động vào giác quan con người thì đem lại cảm giác.",
+                    "Vật chất là cái mà khi tác động vào giác quan con người không đem lại cảm giác.",
+                    "Vật chất luôn luôn đồng nhất với khối lượng."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Vật chất là cái gây nên cảm giác ở con người khi tác động vào giác quan (Trang 128)."
+            },
+            {
+                id: 45,
+                question: "Một trong những nội dung định nghĩa vật chất của V.I. Lênin là:",
+                options: [
+                    "Vật chất là tính thứ hai – cái tồn tại bên ngoài ý thức.",
+                    "Vật chất là cái mà ý thức chẳng qua chỉ là sự phản ánh của nó.",
+                    "Vật chất là cái mà khi tác động vào giác quan con người không đem lại cảm giác.",
+                    "Vật chất luôn đồng nhất với khối lượng."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Một nội dung nữa: ý thức chỉ là sự phản ánh của vật chất (Trang 128)."
+            },
+            {
+                id: 46,
+                question: "Theo chủ nghĩa duy vật biện chứng, vận động là gì?",
+                options: [
+                    "Vận động là sự biến đổi của vật chất về mặt số lượng.",
+                    "Vận động bao gồm tất cả mọi sự thay đổi và mọi quá trình diễn ra trong vũ trụ, kể cả sự thay đổi vị trí lẫn sự thay đổi trong tư duy.",
+                    "Vận động là sự thay đổi chỉ diễn ra trong tư duy con người.",
+                    "Vận động là sự thay đổi vị trí của vật thể trong không gian."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Vận động: mọi sự thay đổi trong vũ trụ, từ đổi chỗ đến tư duy."
+            },
+            {
+                id: 47,
+                question: "Theo chủ nghĩa duy vật biện chứng, đặc điểm vận động của vật chất là:",
+                options: [
+                    "Vận động là do lực hút và lực đẩy của vật thể.",
+                    "Vận động của vật chất là tự thân vận động và mang tính phổ biến.",
+                    "Vận động là do lực hút của Trái Đất.",
+                    "Vận động là do thần thánh sáng tạo."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Vận động của vật chất là tự thân, mang tính phổ biến."
+            },
+            {
+                id: 48,
+                question: "Theo triết học Mác – Lênin, vật chất có những hình thức vận động cơ bản nào?",
+                options: [
+                    "Cơ học, vật lý, sinh học và xã hội.",
+                    "Cơ học, vật lý, hóa học, sinh học và xã hội.",
+                    "Cơ học, hóa học và xã hội.",
+                    "Cơ học, vật lý, hóa học và sinh học."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. 5 hình thức vận động: Cơ học, vật lý, hóa học, sinh học, xã hội (Trang 139)."
+            },
+            {
+                id: 49,
+                question: "Theo chủ nghĩa duy vật biện chứng, hình thức vận động thấp nhất và đơn giản nhất là:",
+                options: [
+                    "Vận động hóa học.",
+                    "Vận động cơ học.",
+                    "Vận động sinh học.",
+                    "Vận động xã hội."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Vận động cơ học là hình thức vận động thấp nhất và đơn giản nhất (Trang 135)."
+            },
+            {
+                id: 50,
+                question: "Theo chủ nghĩa duy vật biện chứng, hình thức vận động cao nhất và phức tạp nhất là:",
+                options: [
+                    "Vận động của các hành tinh.",
+                    "Vận động xã hội.",
+                    "Vận động của phân rã hạt nhân.",
+                    "Vận động sinh học."
+                ],
+                correctIndex: 1,
+                explanation: "Đáp án B. Vận động xã hội là hình thức vận động cao nhất, phức tạp nhất (Trang 139)."
+            }
+        ];
+
+        let state = {
+            quizQuestions: [],
+            userAnswers: {},
+            currentIndex: 0,
+            autoNext: false
+        };
+        let autoNextTimer = null;
+
+        // Khởi tạo giao diện Sáng/Tối khi mở trang
+        window.onload = function () {
+            const saved = localStorage.getItem(THEME_KEY);
+            const isDark = saved === "dark";
+            document.documentElement.classList.toggle("dark", isDark);
+            updateThemeIcons(isDark);
+            document.getElementById("total-bank-count").textContent = QUESTION_BANK.length;
+        };
+
+        function toggleTheme() {
+            const isDark = document.documentElement.classList.toggle("dark");
+            localStorage.setItem(THEME_KEY, isDark ? "dark" : "light");
+            updateThemeIcons(isDark);
+        }
+
+        function updateThemeIcons(isDark) {
+            document.getElementById("icon-sun").classList.toggle("hidden", !isDark);
+            document.getElementById("icon-moon").classList.toggle("hidden", isDark);
+        }
+
+        function shuffleArray(arr) {
+            const copy = [...arr];
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        function clearAutoNextTimer() {
+            if (autoNextTimer) {
+                clearTimeout(autoNextTimer);
+                autoNextTimer = null;
+            }
+        }
+
+        function startQuiz() {
+            clearAutoNextTimer();
+            const shuffleQuestions = document.getElementById("toggle-shuffle-questions").checked;
+            const shuffleOptions = document.getElementById("toggle-shuffle-options").checked;
+            const autoNext = document.getElementById("toggle-auto-next").checked;
+
+            let prepared = QUESTION_BANK.map(q => {
+                const opts = q.options.map((text, idx) => ({
+                    text,
+                    isCorrect: idx === q.correctIndex
+                }));
+                return {
+                    id: q.id,
+                    question: q.question,
+                    options: shuffleOptions ? shuffleArray(opts) : opts,
+                    explanation: q.explanation
+                };
+            });
+
+            if (shuffleQuestions) prepared = shuffleArray(prepared);
+
+            state = { quizQuestions: prepared, userAnswers: {}, currentIndex: 0, autoNext };
+
+            document.getElementById("setup-screen").classList.add("hidden");
+            document.getElementById("summary-modal").classList.add("hidden");
+            document.getElementById("quiz-screen").classList.remove("hidden");
+            document.getElementById("header-setup-btn").classList.remove("hidden");
+
+            renderPalette();
+            renderQuestion();
+            updateStats();
+        }
+
+        function returnToSetup() {
+            clearAutoNextTimer();
+            document.getElementById("summary-modal").classList.add("hidden");
+            document.getElementById("quiz-screen").classList.add("hidden");
+            document.getElementById("header-setup-btn").classList.add("hidden");
+            document.getElementById("setup-screen").classList.remove("hidden");
+        }
+
+        function restartQuiz() {
+            clearAutoNextTimer();
+            state.userAnswers = {};
+            state.currentIndex = 0;
+            renderPalette();
+            renderQuestion();
+            updateStats();
+        }
+
+        function renderQuestion() {
+            const q = state.quizQuestions[state.currentIndex];
+            const total = state.quizQuestions.length;
+            const selectedIdx = state.userAnswers[state.currentIndex];
+            const hasAnswered = selectedIdx !== undefined;
+
+            document.getElementById("question-index-badge").textContent = `Câu ${state.currentIndex + 1} / ${total}`;
+            document.getElementById("original-id-badge").textContent = `Gốc: Câu ${q.id}`;
+            document.getElementById("question-text").textContent = q.question;
+
+            const statusBadge = document.getElementById("question-status-badge");
+            if (hasAnswered) {
+                const isCorrect = q.options[selectedIdx].isCorrect;
+                statusBadge.classList.remove("hidden", "bg-emerald-100", "text-emerald-700", "dark:bg-emerald-950", "dark:text-emerald-300", "bg-rose-100", "text-rose-700", "dark:bg-rose-950", "dark:text-rose-300");
+                if (isCorrect) {
+                    statusBadge.classList.add("bg-emerald-100", "text-emerald-700", "dark:bg-emerald-950", "dark:text-emerald-300");
+                    statusBadge.textContent = "✓ Chính xác";
+                } else {
+                    statusBadge.classList.add("bg-rose-100", "text-rose-700", "dark:bg-rose-950", "dark:text-rose-300");
+                    statusBadge.textContent = "✕ Chưa đúng";
+                }
+            } else {
+                statusBadge.classList.add("hidden");
+            }
+
+            const container = document.getElementById("options-container");
+            container.innerHTML = "";
+
+            q.options.forEach((opt, idx) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+
+                let classes = "w-full text-left p-4 rounded-xl border-2 transition flex items-start gap-3.5 text-sm sm:text-base ";
+                let letterClasses = "w-7 h-7 rounded-lg flex items-center justify-center font-bold text-xs shrink-0 mt-0.5 ";
+
+                if (!hasAnswered) {
+                    classes += "border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800/50 hover:border-indigo-500 hover:bg-indigo-50/40 dark:hover:bg-indigo-950/30 text-slate-800 dark:text-slate-100 cursor-pointer";
+                    letterClasses += "bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200";
+                } else {
+                    btn.disabled = true;
+                    if (opt.isCorrect) {
+                        classes += "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-100 font-medium";
+                        letterClasses += "bg-emerald-500 text-white";
+                    } else if (idx === selectedIdx && !opt.isCorrect) {
+                        classes += "border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-100";
+                        letterClasses += "bg-rose-500 text-white";
+                    } else {
+                        classes += "border-slate-100 dark:border-slate-800 bg-slate-50/60 dark:bg-slate-900/40 text-slate-400 dark:text-slate-500";
+                        letterClasses += "bg-slate-200/70 dark:bg-slate-800 text-slate-400 dark:text-slate-500";
+                    }
+                }
+
+                btn.className = classes;
+                btn.innerHTML = `<span class="${letterClasses}">${LETTERS[idx]}</span><span class="flex-1 leading-relaxed">${opt.text}</span>`;
+                if (!hasAnswered) btn.onclick = () => selectAnswer(idx);
+                container.appendChild(btn);
+            });
+
+            const expBox = document.getElementById("explanation-box");
+            const expTitle = document.getElementById("explanation-title");
+            const expText = document.getElementById("explanation-text");
+
+            if (hasAnswered) {
+                const isCorrect = q.options[selectedIdx].isCorrect;
+                const correctOptIdx = q.options.findIndex(o => o.isCorrect);
+                expBox.classList.remove("hidden", "bg-emerald-50", "border-emerald-200", "dark:bg-emerald-950/40", "dark:border-emerald-800", "bg-amber-50", "border-amber-200", "dark:bg-amber-950/40", "dark:border-amber-800");
+                if (isCorrect) {
+                    expBox.classList.add("bg-emerald-50", "border-emerald-200", "dark:bg-emerald-950/40", "dark:border-emerald-800");
+                    expTitle.className = "font-bold mb-1 text-emerald-800 dark:text-emerald-300";
+                    expTitle.textContent = `✓ Chính xác! Bạn đã chọn đúng đáp án ${LETTERS[correctOptIdx]}.`;
+                } else {
+                    expBox.classList.add("bg-amber-50", "border-amber-200", "dark:bg-amber-950/40", "dark:border-amber-800");
+                    expTitle.className = "font-bold mb-1 text-amber-800 dark:text-amber-300";
+                    expTitle.textContent = `✕ Chưa đúng. Đáp án đúng là ${LETTERS[correctOptIdx]}.`;
+                }
+                expText.textContent = q.explanation;
+            } else {
+                expBox.classList.add("hidden");
+            }
+
+            document.getElementById("btn-prev").disabled = state.currentIndex === 0;
+            document.getElementById("btn-next").disabled = state.currentIndex === total - 1;
+            renderPalette();
+        }
+
+        function selectAnswer(optionIndex) {
+            if (state.userAnswers[state.currentIndex] !== undefined) return;
+            state.userAnswers[state.currentIndex] = optionIndex;
+            renderQuestion();
+            updateStats();
+
+            if (state.autoNext && state.currentIndex < state.quizQuestions.length - 1) {
+                clearAutoNextTimer();
+                autoNextTimer = setTimeout(() => {
+                    if (state.currentIndex < state.quizQuestions.length - 1) {
+                        state.currentIndex++;
+                        renderQuestion();
+                    }
+                }, 1500);
+            }
+        }
+
+        function goToQuestion(idx) {
+            clearAutoNextTimer();
+            state.currentIndex = idx;
+            renderQuestion();
+        }
+
+        function prevQuestion() {
+            clearAutoNextTimer();
+            if (state.currentIndex > 0) {
+                state.currentIndex--;
+                renderQuestion();
+            }
+        }
+
+        function nextQuestion() {
+            clearAutoNextTimer();
+            if (state.currentIndex < state.quizQuestions.length - 1) {
+                state.currentIndex++;
+                renderQuestion();
+            }
+        }
+
+        function renderPalette() {
+            const grid = document.getElementById("palette-grid");
+            grid.innerHTML = "";
+            state.quizQuestions.forEach((q, idx) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.textContent = idx + 1;
+                const ans = state.userAnswers[idx];
+                let classes = "h-10 rounded-xl text-sm font-bold transition border flex items-center justify-center cursor-pointer ";
+                if (ans === undefined) classes += "bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:border-indigo-400";
+                else if (q.options[ans].isCorrect) classes += "bg-emerald-500 border-emerald-500 text-white hover:bg-emerald-600";
+                else classes += "bg-rose-500 border-rose-500 text-white hover:bg-rose-600";
+                if (idx === state.currentIndex) classes += " ring-2 ring-indigo-600 ring-offset-2 dark:ring-offset-slate-900";
+                btn.className = classes;
+                btn.onclick = () => goToQuestion(idx);
+                grid.appendChild(btn);
+            });
+        }
+
+        function updateStats() {
+            const total = state.quizQuestions.length;
+            let answered = 0, correct = 0, wrong = 0;
+            state.quizQuestions.forEach((q, idx) => {
+                const ans = state.userAnswers[idx];
+                if (ans !== undefined) {
+                    answered++;
+                    if (q.options[ans].isCorrect) correct++; else wrong++;
+                }
+            });
+            document.getElementById("stat-answered").textContent = `${answered}/${total}`;
+            document.getElementById("stat-correct").textContent = correct;
+            document.getElementById("stat-wrong").textContent = wrong;
+            document.getElementById("stat-score").textContent = total > 0 ? ((correct / total) * 10).toFixed(1) : "0.0";
+            document.getElementById("progress-bar").style.width = `${total > 0 ? Math.round((answered / total) * 100) : 0}%`;
+        }
+
+        function openSummaryModal() {
+            const total = state.quizQuestions.length;
+            let answered = 0, correct = 0, wrong = 0;
+            state.quizQuestions.forEach((q, idx) => {
+                const ans = state.userAnswers[idx];
+                if (ans !== undefined) {
+                    answered++;
+                    if (q.options[ans].isCorrect) correct++; else wrong++;
+                }
+            });
+            document.getElementById("modal-answered").textContent = `${answered}/${total}`;
+            document.getElementById("modal-correct").textContent = correct;
+            document.getElementById("modal-wrong").textContent = wrong;
+            document.getElementById("modal-score").textContent = `${total > 0 ? ((correct / total) * 10).toFixed(1) : "0.0"} / 10`;
+            document.getElementById("summary-modal").classList.remove("hidden");
+        }
+
+        function closeSummaryModal() {
+            document.getElementById("summary-modal").classList.add("hidden");
+        }
+    </script>
+</body>
+</html>
